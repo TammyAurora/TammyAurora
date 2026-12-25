@@ -1,16 +1,22 @@
-## Hi there 👋
+# Good morning, I'm TammyAurora 🎮
 
-<!--
-**TammyAurora/TammyAurora** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · Kotlin
 
-Here are some ideas to get you started:
+I'm a computer engineering student. Always tinkering. Writing from The Hague, Netherlands.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm up to
+
+- 📍 Around The Hague, Netherlands
+- 🔨 Building my dotfiles
+
+## A few things about me
+
+- 🔭 Currently building a data pipeline
+- ⚡ Enjoys cycling and rock climbing
+- 🗣️ Conversational Serbian
+
+## Curious about
+
+- web performance
+- developer tooling
+- side projects
